@@ -17,7 +17,9 @@ Mon parcours pour devenir développeur backend Python (51 semaines).
 | S5 | Slices, compréhensions, tri et formatage | s05-outils-texte   | Terminé |
 | S6 |  Fichiers, CSV, JSON, os, datetime | s06-csv-vers-json  | Terminé |
 | S7 | Erreurs, regex et environnements | s07-extracteur-rege | Terminé |
-| S8 | Programmation orientée objet | s08-bibliotheque-poo | En cours |
+| S8 | Programmation orientée objet | s08-bibliotheque-poo | Terminé |
+| S9 | Générateurs, décorateurs, context managers | s09-decorateurs | Terminé |
+| S10 | Tests pytest et projet CLI | s10-gestionnaire-depenses | En cours |
 
      
 
