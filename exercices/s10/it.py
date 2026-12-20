@@ -1,0 +1,5 @@
+var = iter("nom")
+print(next(var))
+print(next(var))
+print(next(var))
+print(var)

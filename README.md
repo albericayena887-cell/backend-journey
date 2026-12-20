@@ -6,6 +6,7 @@ Mon parcours pour devenir développeur backend Python (51 semaines).
 - `sXX-nom/` : le mini-projet de chaque semaine, avec son README
 - `exercices/` : mes exercices quotidiens (à partir de S3)
 - `carnet-erreurs.md` : mes erreurs et leurs corrections
+    *pip freeze > requirements.txt
 
 ## Progression
 | Semaine | Sujet | Mini-projet | Statut |
@@ -19,7 +20,8 @@ Mon parcours pour devenir développeur backend Python (51 semaines).
 | S7 | Erreurs, regex et environnements | s07-extracteur-rege | Terminé |
 | S8 | Programmation orientée objet | s08-bibliotheque-poo | Terminé |
 | S9 | Générateurs, décorateurs, context managers | s09-decorateurs | Terminé |
-| S10 | Tests pytest et projet CLI | s10-gestionnaire-depenses | En cours |
+| S10 | Tests pytest et projet CLI | s10-gestionnaire-depenses | Terminé |
+| S11 |  Rattrapage Phase 1 | s11-refais-sans-regarder | En cours |
 
      
 
